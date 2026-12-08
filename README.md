@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:101010,70:292929,100:484848&height=185&section=header&text=DYLAN%20RAMOS&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=SOFTWARE%20%C2%B7%20SYSTEMS%20%C2%B7%20DESIGN&descSize=13&descAlignY=58&animation=fadeIn" width="100%" alt="Dylan Ramos" />
@@ -19,14 +18,6 @@
 
 Software developer focused on full-stack applications, AI-powered tools, IT support, and digital design. Building practical solutions with clean interfaces and reliable systems.
 
-### SELECTED WORK
-
-| PROJECT | DESCRIPTION |
-|---|---|
-| **[Resuma](https://www.resuma.tech)** | Resume, cover letter, and portfolio builder. |
-| **[Motus](https://github.com/Dyl4nweb/Tracker-App)** | Habit tracking and progress management. |
-| **[Varex AI](https://www.dylanramos.site)** | Conversational AI and voice interaction. |
-
 ### TECH STACK
 
 <div align="center">
@@ -43,13 +34,6 @@ Software developer focused on full-stack applications, AI-powered tools, IT supp
 
 <img src="https://skillicons.dev/icons?i=git,github,vercel,netlify&theme=dark" alt="Developer tools and deployment" />
 
-</div>
-
-### GITHUB STREAK
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Dyl4nweb&hide_border=true&background=080808&ring=737373&fire=BDBDBD&currStreakLabel=E5E5E5&sideLabels=A3A3A3&dates=666666&currStreakNum=FFFFFF&sideNums=E5E5E5" alt="GitHub contribution streak" />
 </div>
 
 ---
