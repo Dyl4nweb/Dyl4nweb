@@ -1,4 +1,3 @@
-
 import fs from "node:fs";
 
 const logoFile = ["Dylan Ramos Logo.png", "logo.png"].find((f) =>
@@ -6,9 +5,7 @@ const logoFile = ["Dylan Ramos Logo.png", "logo.png"].find((f) =>
 );
 
 if (!logoFile) {
-  throw new Error(
-    'Upload muna ang "Dylan Ramos Logo.png" (o "logo.png") sa root ng repo.'
-  );
+  throw new Error('Put "Dylan Ramos Logo.png" (or "logo.png") in the repo root.');
 }
 
 const logoBase64 = fs.readFileSync(logoFile).toString("base64");
@@ -28,7 +25,7 @@ const svg = `<svg width="860" height="206" viewBox="0 0 860 206" fill="none" xml
          x="48" y="31" width="144" height="144"
          preserveAspectRatio="xMidYMid meet" />
 
-  <line x1="218" y1="42" x2="218" y2="164" stroke="#3f4248" stroke-width="1.5" />
+  <line x1="216" y1="42" x2="216" y2="164" stroke="#3f4248" stroke-width="1.5" />
 
   <text x="256" y="98"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
@@ -37,7 +34,7 @@ const svg = `<svg width="860" height="206" viewBox="0 0 860 206" fill="none" xml
         letter-spacing="-0.9"
         fill="#f4f4f5">DYLAN RAMOS</text>
 
-  <text x="256" y="130"
+  <text x="256" y="129"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
         font-size="13"
         font-weight="500"
@@ -49,4 +46,4 @@ const svg = `<svg width="860" height="206" viewBox="0 0 860 206" fill="none" xml
 `;
 
 fs.writeFileSync("profile-header.svg", svg, "utf8");
-console.log("Generated profile-header.svg using", logoFile);
+console.log("Generated profile-header.svg");
