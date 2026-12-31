@@ -9,30 +9,9 @@ const headers = {
   ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {}),
 };
 
-const LANG_COLORS = {
-  TypeScript: "#3178c6",
-  JavaScript: "#f1e05a",
-  CSS: "#a78bfa",
-  HTML: "#e34c26",
-  Python: "#3572a5",
-  Rust: "#dea584",
-  Java: "#b07219",
-  "C#": "#178600",
-  PHP: "#4f5d95",
-  Shell: "#89e051",
-  Go: "#00add8",
-  SCSS: "#c6538c",
-  Vue: "#41b883",
-  Svelte: "#ff3e00",
-  Kotlin: "#a97bff",
-  Swift: "#f05138",
-  Dart: "#00b4ab",
-  Other: "#71717a",
-};
+const MONO_SCALE = ["#f4f4f5", "#9599a1", "#686c75", "#4c5058", "#383b42"];
+const colorFor = (_name, i) => MONO_SCALE[i % MONO_SCALE.length];
 
-const FALLBACK = ["#c8f560", "#ff6b9d", "#c4b5fd", "#60a5fa", "#3ecf8e"];
-
-const colorFor = (name, i) => LANG_COLORS[name] || FALLBACK[i % FALLBACK.length];
 const escapeXml = (s) =>
   String(s)
     .replaceAll("&", "&amp;")
@@ -95,7 +74,6 @@ async function main() {
   if (!display.length) display.push(sorted[0]);
   const shownTotal = display.reduce((sum, [, b]) => sum + b, 0);
 
-  // Largest-remainder rounding so percentages add up to 100%
   const items = display.map(([name, bytes]) => {
     const exact = (bytes / shownTotal) * 100;
     return { name, bytes, pct: Math.floor(exact), rem: exact - Math.floor(exact) };
@@ -107,45 +85,47 @@ async function main() {
     remPts -= 1;
   }
 
-  const BAR_X = 32;
-  const BAR_Y = 74;
-  const BAR_W = 796;
-  const BAR_H = 26;
+  const BAR_X = 40;
+  const BAR_Y = 80;
+  const BAR_W = 780;
+  const BAR_H = 22;
+  const GAP = 2;
 
   let curX = BAR_X;
   const barRects = items
     .map((item, i) => {
       const remaining = BAR_X + BAR_W - curX;
       if (remaining <= 0) return "";
-      const w =
+      const rawW =
         i === items.length - 1
           ? remaining
           : Math.min(
               remaining,
               Math.max(0, Math.round((item.bytes / shownTotal) * BAR_W))
             );
-      const rect = `<rect x="${curX}" y="${BAR_Y}" width="${w}" height="${BAR_H}" fill="${colorFor(item.name, i)}" />`;
-      curX += w;
-      return rect;
+      const drawW = i < items.length - 1 && rawW > GAP + 1 ? rawW - GAP : rawW;
+      curX += rawW;
+      if (drawW <= 0) return "";
+      return `<rect x="${curX - rawW}" y="${BAR_Y}" width="${drawW}" height="${BAR_H}" fill="${colorFor(item.name, i)}" />`;
     })
     .filter(Boolean)
     .join("\n    ");
 
-  let legX = 32;
-  let legY = 128;
+  let legX = 40;
+  let legY = 138;
   const legend = items
     .map((item, i) => {
       const label = `${item.name.toUpperCase()} ${item.pct}%`;
-      const estW = label.length * 8.2 + 48;
-      if (legX + estW > 828 && legX > 32) {
-        legX = 32;
+      const estW = label.length * 9.5 + 46;
+      if (legX + estW > 820 && legX > 40) {
+        legX = 40;
         legY += 28;
       }
       const x = Math.round(legX);
       const y = legY;
       legX += estW;
-      return `<rect x="${x}" y="${y - 11}" width="13" height="13" rx="3" fill="${colorFor(item.name, i)}" />
-    <text x="${x + 21}" y="${y}">${escapeXml(item.name.toUpperCase())}<tspan dx="6" fill="#9ca3af">${item.pct}%</tspan></text>`;
+      return `<rect x="${x}" y="${y - 10}" width="11" height="11" rx="3" fill="${colorFor(item.name, i)}" />
+    <text x="${x + 18}" y="${y}">${escapeXml(item.name.toUpperCase())}<tspan dx="6" fill="#9ca3af" font-weight="500">${item.pct}%</tspan></text>`;
     })
     .join("\n    ");
 
@@ -154,29 +134,31 @@ async function main() {
 
   const svg = `<svg width="860" height="${height}" viewBox="0 0 860 ${height}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="card-bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0d0e10" />
-      <stop offset="100%" stop-color="#232427" />
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060607" />
+      <stop offset="45%" stop-color="#141517" />
+      <stop offset="100%" stop-color="#252628" />
     </linearGradient>
     <clipPath id="bar-clip">
-      <rect x="${BAR_X}" y="${BAR_Y}" width="${BAR_W}" height="${BAR_H}" rx="13" />
+      <rect x="${BAR_X}" y="${BAR_Y}" width="${BAR_W}" height="${BAR_H}" rx="11" />
     </clipPath>
   </defs>
 
-  <rect x="0.5" y="0.5" width="859" height="${height - 1}" rx="24" fill="url(#card-bg)" stroke="#323438" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="859" height="${height - 1}" rx="30" fill="url(#card-bg)" stroke="#2e3033" stroke-width="1" />
 
-  <text x="32" y="48"
-        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
-        font-size="14"
-        font-weight="600"
-        letter-spacing="1.5"
-        fill="#a1a1aa">TOP LANGUAGES</text>
+  <text x="40" y="46"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="13"
+        font-weight="500"
+        letter-spacing="2"
+        fill="#9ca3af">TOP LANGUAGES</text>
+  <rect x="40" y="56" width="44" height="2.5" rx="1.25" fill="#d4d4d8" />
 
-  <text x="828" y="50"
+  <text x="820" y="53"
         text-anchor="end"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="28"
-        font-weight="700"
+        font-size="30"
+        font-weight="800"
         letter-spacing="-0.5"
         fill="#f4f4f5">${topName}</text>
 
@@ -184,11 +166,11 @@ async function main() {
     ${barRects}
   </g>
 
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
-     font-size="13"
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+     font-size="12.5"
      font-weight="600"
-     letter-spacing="0.8"
-     fill="#e4e4e7">
+     letter-spacing="1.4"
+     fill="#f4f4f5">
     ${legend}
   </g>
 </svg>
