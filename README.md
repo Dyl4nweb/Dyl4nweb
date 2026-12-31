@@ -13,13 +13,13 @@
 </p>
 
 <p>
-<img src="./tech-stack.svg"
+<img src="./top-languages.svg"
      width="100%"
-     alt="Tech Stack - TypeScript, Next.js, React Native, Tailwind CSS, Supabase, Node.js, PostgreSQL, Vercel" />
+     alt="Top Languages - TypeScript 89%, JavaScript 7%, CSS 4%" />
 </p>
 
 <p>
-<sub><code>this ain't over.</code> &nbsp;—&nbsp; Aubrey Graham</sub>
+<sub><code>&gt; this ain't over._</code> &nbsp;—&nbsp; Aubrey Graham</sub>
 </p>
 
 </div>
