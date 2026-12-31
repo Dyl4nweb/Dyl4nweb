@@ -1,28 +1,25 @@
 <div align="center">
 
+<p>
 <img src="./profile-header.png"
      width="100%"
-     alt="Dylan Ramos - Software Engineer, Content Creator, AI Builder"/>
+     alt="Dylan Ramos - Software Engineer, Content Creator, AI Builder" />
+</p>
 
-<br/><br/>
-
+<p>
 <a href="https://www.dylanramos.site">Portfolio ↗</a>
 &nbsp; · &nbsp;
 <a href="https://github.com/Dyl4nweb">GitHub ↗</a>
+</p>
 
-<br/><br/><br/>
+<p>
+<img src="./tech-stack.svg"
+     width="100%"
+     alt="Tech Stack - TypeScript, Next.js, React Native, Tailwind CSS, Supabase, Node.js, PostgreSQL, Vercel" />
+</p>
 
-<!-- TECH STACK -->
-<!-- Paste your tech stack icons/badges here -->
-
-
-
-<!-- /TECH STACK -->
-
-<br/><br/><br/>
-
-<img src="./this-aint-over.png"
-     width="320"
-     alt="this ain't over. — Aubrey Graham"/>
+<p>
+<sub><code>this ain't over.</code> &nbsp;—&nbsp; Aubrey Graham</sub>
+</p>
 
 </div>
