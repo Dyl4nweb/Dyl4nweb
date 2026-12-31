@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" width="100%" alt="Dylan Ramos"/>
+<img src="./profile-header.svg" width="100%" alt="Dylan Ramos"/>
 
 <br/><br/>
 
