@@ -19,6 +19,14 @@
 </p>
 
 <p>
+<a href="https://www.dylanramos.site/projects">
+  <img src="./top-apps.svg"
+       width="100%"
+       alt="Top Web Apps - Snapzy, Resuma, Motus, Calendar Planner, Roadster 3D" />
+</a>
+</p>
+
+<p>
 <sub><code>&gt; this ain't over._</code> &nbsp;—&nbsp; Aubrey Graham</sub>
 </p>
 
