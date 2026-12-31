@@ -1,1 +1,65 @@
 
+<svg width="860" height="436" viewBox="0 0 860 436" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060607" />
+      <stop offset="45%" stop-color="#141517" />
+      <stop offset="100%" stop-color="#252628" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="435" rx="30" fill="url(#card-bg)" stroke="#2e3033" stroke-width="1" />
+
+  <text x="40" y="46"
+        font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif"
+        font-size="13"
+        font-weight="500"
+        letter-spacing="2"
+        fill="#9ca3af">TOP WEB APPS</text>
+  <rect x="40" y="56" width="44" height="2.5" rx="1.25" fill="#d4d4d8" />
+
+  <text x="820" y="53"
+        text-anchor="end"
+        font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif"
+        font-size="30"
+        font-weight="800"
+        letter-spacing="-0.5"
+        fill="#f4f4f5">5 Shipped</text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+    <!-- 1. SNAPZY -->
+    <rect x="40" y="82" width="780" height="56" rx="14" fill="#ffffff" fill-opacity="0.03" stroke="#2e3033" stroke-width="1" />
+    <rect x="58" y="105" width="10" height="10" rx="3" fill="#f4f4f5" />
+    <text x="80" y="106" font-size="15" font-weight="700" letter-spacing="0.3" fill="#f4f4f5">SNAPZY<tspan dx="8" font-size="11.5" font-weight="500" letter-spacing="0.8" fill="#71717a">WEB APP</tspan></text>
+    <text x="80" y="124" font-size="12" font-weight="400" fill="#9ca3af">Your camera, your creativity &#8212; interactive web photo booth</text>
+    <text x="802" y="114" text-anchor="end" font-size="11.5" font-weight="600" letter-spacing="1" fill="#a1a1aa">NEXT.JS &#183; TS &#183; CONVEX</text>
+
+    <!-- 2. RESUMA -->
+    <rect x="40" y="148" width="780" height="56" rx="14" fill="#ffffff" fill-opacity="0.03" stroke="#2e3033" stroke-width="1" />
+    <rect x="58" y="171" width="10" height="10" rx="3" fill="#c4c7ce" />
+    <text x="80" y="172" font-size="15" font-weight="700" letter-spacing="0.3" fill="#f4f4f5">RESUMA<tspan dx="8" font-size="11.5" font-weight="500" letter-spacing="0.5" fill="#71717a">resuma.tech</tspan></text>
+    <text x="80" y="190" font-size="12" font-weight="400" fill="#9ca3af">Craft resumes &amp; portfolios that actually land interviews</text>
+    <text x="802" y="180" text-anchor="end" font-size="11.5" font-weight="600" letter-spacing="1" fill="#a1a1aa">NEXT.JS &#183; PRISMA &#183; PG</text>
+
+    <!-- 3. MOTUS -->
+    <rect x="40" y="214" width="780" height="56" rx="14" fill="#ffffff" fill-opacity="0.03" stroke="#2e3033" stroke-width="1" />
+    <rect x="58" y="237" width="10" height="10" rx="3" fill="#9599a1" />
+    <text x="80" y="238" font-size="15" font-weight="700" letter-spacing="0.3" fill="#f4f4f5">MOTUS<tspan dx="8" font-size="11.5" font-weight="500" letter-spacing="0.8" fill="#71717a">HABIT TRACKER</tspan></text>
+    <text x="80" y="256" font-size="12" font-weight="400" fill="#9ca3af">Distraction-free daily habit tracker &amp; progress manager</text>
+    <text x="802" y="246" text-anchor="end" font-size="11.5" font-weight="600" letter-spacing="1" fill="#a1a1aa">NEXT.JS &#183; SUPABASE</text>
+
+    <!-- 4. CALENDAR PLANNER -->
+    <rect x="40" y="280" width="780" height="56" rx="14" fill="#ffffff" fill-opacity="0.03" stroke="#2e3033" stroke-width="1" />
+    <rect x="58" y="303" width="10" height="10" rx="3" fill="#6f737c" />
+    <text x="80" y="304" font-size="15" font-weight="700" letter-spacing="0.3" fill="#f4f4f5">CALENDAR PLANNER<tspan dx="8" font-size="11.5" font-weight="500" letter-spacing="0.8" fill="#71717a">OFFLINE PWA</tspan></text>
+    <text x="80" y="322" font-size="12" font-weight="400" fill="#9ca3af">Minimalist offline-first clinical duty &amp; schedule planner</text>
+    <text x="802" y="312" text-anchor="end" font-size="11.5" font-weight="600" letter-spacing="1" fill="#a1a1aa">NEXT.JS &#183; FASTAPI</text>
+
+    <!-- 5. ROADSTER -->
+    <rect x="40" y="346" width="780" height="56" rx="14" fill="#ffffff" fill-opacity="0.03" stroke="#2e3033" stroke-width="1" />
+    <rect x="58" y="369" width="10" height="10" rx="3" fill="#565a62" />
+    <text x="80" y="370" font-size="15" font-weight="700" letter-spacing="0.3" fill="#f4f4f5">ROADSTER 3D<tspan dx="8" font-size="11.5" font-weight="500" letter-spacing="0.8" fill="#71717a">NLEX CYBER SKYWAY</tspan></text>
+    <text x="80" y="388" font-size="12" font-weight="400" fill="#9ca3af">Retro arcade highway racer &#183; Manila to Pangasinan</text>
+    <text x="802" y="378" text-anchor="end" font-size="11.5" font-weight="600" letter-spacing="1" fill="#a1a1aa">JS &#183; PYTHON &#183; CSS</text>
+  </g>
+</svg>
