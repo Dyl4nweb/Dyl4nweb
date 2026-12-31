@@ -10,4 +10,19 @@
 &nbsp; · &nbsp;
 <a href="https://github.com/Dyl4nweb">GitHub ↗</a>
 
+<br/><br/><br/>
+
+<!-- TECH STACK -->
+<!-- Paste your tech stack icons/badges here -->
+
+
+
+<!-- /TECH STACK -->
+
+<br/><br/><br/>
+
+<img src="./this-aint-over.png"
+     width="320"
+     alt="this ain't over. — Aubrey Graham"/>
+
 </div>
