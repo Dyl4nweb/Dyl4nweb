@@ -14,13 +14,13 @@
         rx="38" fill="url(#bg)"
         stroke="#555555" stroke-width="2"/>
 
-  <text x="600" y="150"
-        text-anchor="middle"
+   <text x="820" y="53"
+        text-anchor="end"
         font-family="Arial, Helvetica, sans-serif"
-        font-size="78"
+        font-size="30"
         font-weight="700"
-        letter-spacing="-3"
-        fill="#FFFFFF">
+        letter-spacing="-1.15"
+        fill="#FFFFFF">${topName}</text>
     DYLAN RAMOS
   </text>
 
