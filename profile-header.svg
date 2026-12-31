@@ -5,35 +5,13 @@
       <stop offset="45%" stop-color="#141517" />
       <stop offset="100%" stop-color="#252628" />
     </linearGradient>
-    <linearGradient id="cap-base" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#252930" />
-      <stop offset="100%" stop-color="#0b0d10" />
-    </linearGradient>
-    <linearGradient id="cap-top" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2b3038" />
-      <stop offset="100%" stop-color="#15181d" />
-    </linearGradient>
-    <linearGradient id="d-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="100%" stop-color="#d4d4d8" />
-    </linearGradient>
-    <filter id="d-shadow" x="-15%" y="-15%" width="130%" height="140%">
-      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.65" />
-    </filter>
   </defs>
 
   <rect x="0.5" y="0.5" width="859" height="205" rx="30" fill="url(#card-bg)" stroke="#2e3033" stroke-width="1" />
 
-  <g>
-    <path d="M 70 38 L 160 38 Q 173 38 175 51 L 182 152 Q 183 168 167 168 L 63 168 Q 47 168 48 152 L 55 51 Q 57 38 70 38 Z"
-          fill="url(#cap-base)" stroke="#3a3f48" stroke-width="1.2" />
-    <path d="M 73 43 L 157 43 Q 166 43 167 52 L 171 129 Q 172 139 161 139 L 69 139 Q 58 139 59 129 L 63 52 Q 64 43 73 43 Z"
-          fill="url(#cap-top)" stroke="#4a505c" stroke-width="1" />
-    <path d="M 52 162 L 66 138 M 178 162 L 164 138" stroke="#1b1e24" stroke-width="1.5" />
-
-    <path d="M 88 61 L 109 61 C 134 61 146 74 146 91 C 146 109 134 121 108 121 L 89 121 Q 84 121 84 116 C 84 100 91 84 107 81 C 99 90 98 99 98 107 Q 98 110 102 110 L 109 110 C 124 110 132 102 132 91 C 132 79 123 72 108 72 C 96 72 90 75 85 83 Q 84 85 84 82 L 84 65 Q 84 61 88 61 Z"
-          fill="url(#d-grad)" filter="url(#d-shadow)" />
-  </g>
+  <image href="data:image/png;base64,PASTE_BASE64_HERE"
+         x="48" y="31" width="144" height="144"
+         preserveAspectRatio="xMidYMid meet" />
 
   <line x1="216" y1="42" x2="216" y2="164" stroke="#3f4248" stroke-width="1.5" />
 
