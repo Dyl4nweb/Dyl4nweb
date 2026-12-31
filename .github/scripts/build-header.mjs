@@ -1,14 +1,7 @@
 import fs from "node:fs";
 
-const logoFile = ["Dylan Ramos Logo.png", "logo.png"].find((f) =>
-  fs.existsSync(f)
-);
-
-if (!logoFile) {
-  throw new Error('Put "Dylan Ramos Logo.png" (or "logo.png") in the repo root.');
-}
-
-const logoBase64 = fs.readFileSync(logoFile).toString("base64");
+const logoPath = "Dylan Ramos Logo.png";
+const logoBase64 = fs.readFileSync(logoPath).toString("base64");
 
 const svg = `<svg width="860" height="206" viewBox="0 0 860 206" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -46,4 +39,3 @@ const svg = `<svg width="860" height="206" viewBox="0 0 860 206" fill="none" xml
 `;
 
 fs.writeFileSync("profile-header.svg", svg, "utf8");
-console.log("Generated profile-header.svg");
