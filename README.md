@@ -1,7 +1,7 @@
 <div align="center">
 
 <p>
-<img src="./profile-header.png"
+<img src="./profile-header.svg"
      width="100%"
      alt="Dylan Ramos - Software Engineer, Content Creator, AI Builder" />
 </p>
