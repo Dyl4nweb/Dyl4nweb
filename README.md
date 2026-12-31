@@ -15,7 +15,7 @@
 <p>
 <img src="./top-languages.svg"
      width="100%"
-     alt="Top Languages - TypeScript 89%, JavaScript 7%, CSS 4%" />
+     alt="Top Languages" />
 </p>
 
 <p>
