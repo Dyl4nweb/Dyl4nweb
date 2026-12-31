@@ -1,34 +1,41 @@
-<svg width="860" height="164" viewBox="0 0 860 164" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="860" height="172" viewBox="0 0 860 172" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060607" />
+      <stop offset="45%" stop-color="#141517" />
+      <stop offset="100%" stop-color="#252628" />
+    </linearGradient>
     <clipPath id="bar-clip">
-      <rect x="32" y="72" width="796" height="28" rx="14" />
+      <rect x="40" y="80" width="780" height="22" rx="11" />
     </clipPath>
   </defs>
 
   
-  <rect x="1" y="1" width="858" height="162" rx="16" fill="#0f0f11" stroke="#26262b" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="859" height="171" rx="30" fill="url(#card-bg)" stroke="#2e3033" stroke-width="1" />
 
   
-  <text x="32" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.5" fill="#e4e4e7">TOP LANGUAGES</text>
+  <text x="40" y="46" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="2" fill="#9ca3af">TOP LANGUAGES</text>
+  <rect x="40" y="56" width="44" height="2.5" rx="1.25" fill="#d4d4d8" />
 
-  <text x="828" y="48" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#f4f4f5">TypeScript</text>
+  
+  <text x="820" y="53" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5" fill="#f4f4f5">TypeScript</text>
 
   
   <g clip-path="url(#bar-clip)">
-    <rect x="32" y="72" width="708" height="28" fill="#c8f560" /> 
-    <rect x="740" y="72" width="56" height="28" fill="#ff6b9d" /> 
-    <rect x="796" y="72" width="32" height="28" fill="#c4b5fd" /> 
+    <rect x="40" y="80" width="692" height="22" fill="#f4f4f5" /> 
+    <rect x="734" y="80" width="53" height="22" fill="#9599a1" /> 
+    <rect x="789" y="80" width="31" height="22" fill="#565a62" /> 
   </g>
 
   
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.8" fill="#e4e4e7">
-    <rect x="32" y="122" width="14" height="14" rx="3" fill="#c8f560" />
-    <text x="54" y="134">TYPESCRIPT<tspan dx="6">89%</tspan></text>
+  <g font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#f4f4f5">
+    <rect x="40" y="130" width="11" height="11" rx="3" fill="#f4f4f5" />
+    <text x="58" y="140">TYPESCRIPT<tspan dx="6" fill="#9ca3af" font-weight="500">89%</tspan></text>
 
-    <rect x="216" y="122" width="14" height="14" rx="3" fill="#ff6b9d" />
-    <text x="238" y="134">JAVASCRIPT<tspan dx="6">7%</tspan></text>
+    <rect x="224" y="130" width="11" height="11" rx="3" fill="#9599a1" />
+    <text x="242" y="140">JAVASCRIPT<tspan dx="6" fill="#9ca3af" font-weight="500">7%</tspan></text>
 
-    <rect x="390" y="122" width="14" height="14" rx="3" fill="#c4b5fd" />
-    <text x="412" y="134">CSS<tspan dx="6">4%</tspan></text>
+    <rect x="404" y="130" width="11" height="11" rx="3" fill="#565a62" />
+    <text x="422" y="140">CSS<tspan dx="6" fill="#9ca3af" font-weight="500">4%</tspan></text>
   </g>
 </svg>
