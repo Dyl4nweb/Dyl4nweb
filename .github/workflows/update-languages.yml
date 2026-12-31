@@ -14,15 +14,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate top-languages.svg
+      - name: Generate SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: node .github/scripts/update-langs.mjs
+        run: |
+          node .github/scripts/update-langs.mjs
+          node .github/scripts/build-header.mjs
 
-      - name: Commit updated SVG
+      - name: Commit updated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add top-languages.svg
-          git diff --cached --quiet || (git commit -m "Update top-languages.svg" && git push)
+          git add top-languages.svg profile-header.svg
+          git diff --cached --quiet || (git commit -m "Update profile SVGs" && git push)
